@@ -8,7 +8,6 @@ license = {file = "LICENSE"}
 dependencies = [
   "flask",
   "flask-socketio",
-  "eventlet",
   "loguru",
   "pydantic",
   "requests",
