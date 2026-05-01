@@ -1,0 +1,113 @@
+{
+  "serverUrl": "localhost",
+  "port": 8000,
+  "apiBaseUrl": "/api",
+  "venv_dir": ".venv",
+  "endpoints": {
+    "entrypoints": {
+      "status": {
+        "path": "/entrypoints/status",
+        "methods": ["GET"],
+        "handler": "handlers.entrypoints.status"
+      },
+      "start": {
+        "path": "/entrypoints/start",
+        "methods": ["POST"],
+        "handler": "handlers.entrypoints.start"
+      },
+      "stop": {
+        "path": "/entrypoints/stop",
+        "methods": ["POST"],
+        "handler": "handlers.entrypoints.stop"
+      },
+      "forceStop": {
+        "path": "/entrypoints/force-stop",
+        "methods": ["POST"],
+        "handler": "handlers.entrypoints.force_stop"
+      },
+      "available": {
+        "path": "/entrypoints/available",
+        "methods": ["GET"],
+        "handler": "handlers.entrypoints.available"
+      }
+    },
+    "thoughts": {
+      "stream": {
+        "path": "/thoughts/stream",
+        "methods": ["SOCK"],
+        "handler": "handlers.thoughts.stream"
+      },
+      "visuals": {
+        "path": "/thoughts/visuals/stream",
+        "methods": ["SOCK"],
+        "handler": "handlers.thoughts.visuals"
+      }
+    },
+    "vision": {
+      "raw": {
+        "path": "/vision/raw/stream",
+        "methods": ["SOCK"],
+        "handler": "handlers.vision.raw"
+      },
+      "depth": {
+        "path": "/vision/depth/stream",
+        "methods": ["SOCK"],
+        "handler": "handlers.vision.depth"
+      },
+      "processed": {
+        "path": "/vision/processed/stream",
+        "methods": ["SOCK"],
+        "handler": "handlers.vision.processed"
+      },
+      "histogram": {
+        "path": "/vision/histogram/stream",
+        "methods": ["SOCK"],
+        "handler": "handlers.vision.histogram"
+      }
+    },
+    "logging": {
+      "directory": {
+        "path": "/logging/dir",
+        "methods": ["GET"],
+        "handler": "handlers.logging.directory"
+      },
+      "read": {
+        "path": "/logging/read",
+        "methods": ["POST"],
+        "handler": "handlers.logging.read"
+      },
+      "stream": {
+        "path": "/logging/stream",
+        "methods": ["SOCK"],
+        "handler": "handlers.logging.stream"
+      }
+    },
+    "telemetry": {
+      "gyro": {
+        "path": "/telemetry/gyro/stream",
+        "methods": ["SOCK"],
+        "handler": "handlers.telemetry.gyro"
+      },
+      "operations": {
+        "path": "/telemetry/operations/stream",
+        "methods": ["SOCK"],
+        "handler": "handlers.telemetry.operations"
+      },
+      "piState": {
+        "path": "/telemetry/pi-state/stream",
+        "methods": ["SOCK"],
+        "handler": "handlers.telemetry.pi_state"
+      },
+      "motorStatus": {
+        "path": "/telemetry/motor-status/stream",
+        "methods": ["SOCK"],
+        "handler": "handlers.telemetry.motor_status"
+      },
+      "visionData": {
+        "path": "/telemetry/vision-data/stream",
+        "methods": ["SOCK"],
+        "handler": "handlers.telemetry.vision_data"
+      }
+    }
+  }
+}
